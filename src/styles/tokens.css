@@ -1,0 +1,64 @@
+/* ==========================================================================
+   Design Tokens & Color Palette (Dark / Light Theme Ready)
+   ========================================================================== */
+:root,
+[data-theme='dark'] {
+  /* Backgrounds */
+  --bg-primary: #060512;
+  --bg-secondary: #0c0a20;
+
+  /* Surfaces & Glassmorphism */
+  --glass-bg: rgba(255, 255, 255, 0.05);
+  --glass-bg-hover: rgba(255, 255, 255, 0.09);
+  --glass-border: rgba(255, 255, 255, 0.14);
+  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+
+  /* Text */
+  --text-primary: #ffffff;
+  --text-secondary: #d4d4e0;
+  --text-muted: #9898b0;
+
+  /* Borders & Dividers */
+  --divider-color: rgba(255, 255, 255, 0.75);
+  --pill-border: rgba(255, 255, 255, 0.65);
+
+  /* Ambient Gradient Blobs */
+  --blob-1-start: #2e2498;
+  --blob-1-end: #140f4a;
+  --blob-2-start: #1f1975;
+  --blob-2-end: #0a0729;
+  --blob-opacity: 0.72;
+
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-script: 'PinyonScript', cursive;
+
+  /* Layout & Transitions */
+  --container-max: 1280px;
+  --transition-fast: 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-base: 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-theme='light'] {
+  --bg-primary: #f5f6fb;
+  --bg-secondary: #eaedf7;
+
+  --glass-bg: rgba(255, 255, 255, 0.55);
+  --glass-bg-hover: rgba(255, 255, 255, 0.75);
+  --glass-border: rgba(18, 16, 48, 0.12);
+  --glass-shadow: 0 8px 32px rgba(24, 22, 66, 0.08);
+
+  --text-primary: #0b0a1a;
+  --text-secondary: #2e2d45;
+  --text-muted: #5c5b75;
+
+  --divider-color: rgba(11, 10, 26, 0.25);
+  --pill-border: rgba(11, 10, 26, 0.45);
+
+  --blob-1-start: #9389ff;
+  --blob-1-end: #c4c0ff;
+  --blob-2-start: #7f74f2;
+  --blob-2-end: #d5d2ff;
+  --blob-opacity: 0.45;
+}

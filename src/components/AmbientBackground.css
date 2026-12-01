@@ -1,0 +1,61 @@
+.ambient-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.ambient-blob {
+  position: absolute;
+  border-radius: 48% 52% 62% 38% / 44% 58% 42% 56%;
+  filter: blur(95px);
+  opacity: var(--blob-opacity);
+  will-change: transform;
+}
+
+.ambient-blob--top-right {
+  width: clamp(340px, 42vw, 640px);
+  height: clamp(400px, 55vh, 720px);
+  top: -8%;
+  right: -8%;
+  background: radial-gradient(
+    circle at 40% 45%,
+    var(--blob-1-start) 0%,
+    var(--blob-1-end) 55%,
+    transparent 80%
+  );
+  animation: blobFloatOne 16s ease-in-out infinite alternate;
+}
+
+.ambient-blob--bottom-left {
+  width: clamp(320px, 38vw, 580px);
+  height: clamp(320px, 46vh, 620px);
+  bottom: -14%;
+  left: -10%;
+  background: radial-gradient(
+    circle at 55% 50%,
+    var(--blob-2-start) 0%,
+    var(--blob-2-end) 58%,
+    transparent 82%
+  );
+  animation: blobFloatTwo 18s ease-in-out infinite alternate;
+}
+
+@keyframes blobFloatOne {
+  0% {
+    transform: translate(0, 0) rotate(0deg) scale(1);
+  }
+  100% {
+    transform: translate(-24px, 28px) rotate(8deg) scale(1.06);
+  }
+}
+
+@keyframes blobFloatTwo {
+  0% {
+    transform: translate(0, 0) rotate(0deg) scale(1);
+  }
+  100% {
+    transform: translate(26px, -22px) rotate(-6deg) scale(1.05);
+  }
+}
